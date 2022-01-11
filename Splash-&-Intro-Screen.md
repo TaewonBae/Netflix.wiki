@@ -27,5 +27,7 @@ gif를 이용하여 Netflix 로딩화면 설정
     <item name="android:background">@drawable/corner_radius</item>
 </style>
 해당 프래그먼트에 
+'''
 override fun getTheme(): Int = R.style.AppBottomSheetDialogTheme
+'''
 getTheme메소드 입력해야 백그라운드 적용됨.
