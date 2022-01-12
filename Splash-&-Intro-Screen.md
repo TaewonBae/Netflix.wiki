@@ -2,8 +2,18 @@
 
 ## 1. Splash Screen
 gif를 이용하여 Netflix 로딩화면 설정
+```kotlin
+ Glide.with(this).load(R.drawable.splash_gif).override(1000,1000).into(gif)
 
 
+        // we used the postDelayed(Runnable, time) method
+        // to send a message with a delayed time.
+        Handler().postDelayed({
+            val intent = Intent(this, IntroActivity::class.java)
+            startActivity(intent)
+            finish()
+        }, 500) // 3000 is the delayed time in milliseconds.
+```
 ## 2. Intro Screen
 
 ### 1). IntroFragment : ViewPager2 
