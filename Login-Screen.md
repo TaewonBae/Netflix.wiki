@@ -7,8 +7,8 @@ textColorHint : Hint색 변경
 hintTextColor : edittext클릭시 hint색이 변경되도록
 
 2. Activity Animation
-  1) res >> anim >> slide_right.xml 을 만들어준다
-  2) Activity에 적용
+1) res >> anim >> slide_right.xml 을 만들어준다
+2) Activity에 적용
 Intro > Login : 오른쪽에서 날라오기       
 overridePendingTransition(R.anim.slide_left,R.anim.nothing)
 Login > Intro : 오른쪽으로 날라가기   
