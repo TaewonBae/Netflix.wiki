@@ -1,4 +1,4 @@
-Welcome to the Netflix wiki!
+### Welcome to the Netflix wiki!
 
 1. Splash Screen
 gif를 이용하여 Netflix 로딩화면 설정
