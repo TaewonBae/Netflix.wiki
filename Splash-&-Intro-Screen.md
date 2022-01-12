@@ -15,7 +15,7 @@ gif를 이용하여 Netflix 로딩화면 설정
 - BottomSheetDialogFragment 해상도 조정 >> offsetFromTop 변수에 숫자 지정후 위에서 어느정도 떨어져있는지 지정
 - BottomSheetDialogFragment 백그라운드 설정 >> corner radius 설정 까다로움
 스타일에 밑 3개 추가한뒤
-'''xml
+```xml
 <style name="AppTheme">
     <item name="bottomSheetDialogTheme">@style/AppBottomSheetDialogTheme</item>
 </style>
@@ -28,7 +28,9 @@ gif를 이용하여 Netflix 로딩화면 설정
        parent="Widget.Design.BottomSheet.Modal">
     <item name="android:background">@drawable/corner_radius</item>
 </style>
-'''
+```
 해당 프래그먼트에 
+```kotlin
 override fun getTheme(): Int = R.style.AppBottomSheetDialogTheme
+```
 getTheme메소드 입력해야 백그라운드 적용됨.
