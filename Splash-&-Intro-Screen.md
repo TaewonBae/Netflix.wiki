@@ -5,6 +5,7 @@ gif를 이용하여 Netflix 로딩화면 설정
 
 
 2. Intro Screen
+
 1). IntroFragment : ViewPager2 
 - Fragment 이동 스무스하게 + IntroActivity Widget(이미지, indicator, 로그인버튼) 유지
 - TabLayout을 이용한 Indicator
