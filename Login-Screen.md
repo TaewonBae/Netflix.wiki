@@ -50,3 +50,19 @@
 overridePendingTransition(R.anim.slide_left,R.anim.nothing)
 - Login > Intro : 오른쪽으로 날라가기   
 overridePendingTransition(R.anim.nothing,R.anim.slide_left_exit)
+
+```kotlin
+//Intro 로그인버튼 : IntroActivity >> LoginActivity
+        intro_login_btn.setOnClickListener {
+            val intent = Intent(this, LoginActivity::class.java)
+            startActivity(intent)
+            overridePendingTransition(R.anim.slide_left,R.anim.nothing)
+
+        }
+//백버튼
+        login_back_btn.setOnClickListener {
+            finish()
+            overridePendingTransition(R.anim.nothing,R.anim.slide_left_exit)
+
+        }
+```
