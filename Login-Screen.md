@@ -6,6 +6,7 @@
 - textCursorDrawable : Cursor색 변경
 - textColorHint : Hint색 변경
 - hintTextColor : edittext클릭시 hint색이 변경되도록
+- passwordToggle로 비밀번호 hide/show 선택
 
 ### 2. Activity Animation
 1). res >> anim >> slide_right.xml 을 만들어준다
